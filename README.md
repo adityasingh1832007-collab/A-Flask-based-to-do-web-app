@@ -21,6 +21,4 @@ This app allows users to add, update, and delete tasks easily.
 - SQLite 🗄️  
 - HTML, CSS 🎨  
 
----
 
-## 📂 Project Structure
